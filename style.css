@@ -1,0 +1,109 @@
+body {
+    background-color: #000033; /* Remplace ton ancienne couleur par celle-ci */
+    color: white; /* Garde le texte blanc par défaut pour qu'il se voit */
+}
+
+/* Le conteneur du Menu */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+}
+/* Le bouton MENU principal - VERSION LARGE */
+.dropbtn {
+    background-color: #333;
+    color: ff007f;
+    padding: 20px;       /* Plus d'espace à l'intérieur */
+    font-size: 28px;     /* Texte plus grand */
+p {
+    color: #fed100;
+    font-size: 18px;
+}
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+    font-weight: bold;
+    width: 80%;          /* ICI : Il prend 80% de la largeur de l'écran */
+    max-width: 600px;    /* Mais il ne dépasse pas 600px pour rester beau */
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3); /* Un peu d'ombre pour le style */
+}
+
+/* On ajuste la boîte qui descend pour qu'elle soit aussi large que le bouton */
+.dropdown {
+    position: relative;
+    display: block;      /* On le met en bloc pour qu'il soit centré */
+    margin: 30px auto;   /* Centré avec de l'espace en haut */
+    width: 100%;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 80%;          /* Même largeur que le bouton */
+    max-width: 600px;
+    left: 50%;           /* On le centre */
+    transform: translateX(-50%);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 20px;       /* Liens plus grands aussi */
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+}
+
+
+/* La boîte qui contient les liens (cachée par défaut) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+/* Les liens à l'intérieur du menu qui descend */
+.dropdown-content a {
+    color: black;
+    padding: 25px;       /* Plus d'espace autour du texte */
+    text-decoration: none;
+    display: block;
+    font-size: 30px;     /* ÉCRITURE BIEN GRANDE ICI */
+    font-weight: bold;   /* En gras pour que ça ressorte bien */
+    border-bottom: 1px solid #ddd; /* Une petite ligne entre chaque pays */
+}
+
+/* Pour le dernier lien, on enlève la ligne du bas */
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #F527EE; /* Le rose flash au survol */
+    color: white;
+}
+
+/* Affiche le menu quand on survole */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+/* Animation qui fait bouger doucement le bouton */
+@keyframes battement {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); box-shadow: 0px 0px 20px rgba(245, 39, 238, 0.5); }
+    100% { transform: scale(1); }
+}
+
+.dropbtn {
+    /* ... garde ton ancien code ici et ajoute juste la ligne en dessous ... */
+    animation: battement 2s infinite ease-in-out;
+    border: 2px solid white; /* Un petit contour pour qu'il brille */
+}
